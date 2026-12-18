@@ -1,4 +1,6 @@
-# Building LLM Systems: A Backend Engineer's Field Guide
+# The Guidebook for AI Engineers
+
+*A practical guide for backend and Java engineers moving into AI engineering.*
 
 A practical handbook for backend engineers with a strong Java background who want to move into AI engineering roles at AI-native and big-tech companies.
 
