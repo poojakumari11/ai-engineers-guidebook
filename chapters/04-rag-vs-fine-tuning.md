@@ -47,9 +47,13 @@ Say this in an interview: "Fine-tuning has an upfront cost, RAG has a per-query 
 
 Fine-tuning also needs retraining when knowledge changes, and it cannot show you where an answer came from.
 
-## A model answer
+## Quick recap
 
-> "I would start with prompting and RAG when knowledge changes fast, answers need citations, or access control matters. I would consider fine-tuning when I need a consistent format or tone, or want a smaller faster model for a stable task. Most production systems end up with RAG plus prompting, and I would only fine-tune after evals show a gap I cannot close otherwise."
+> **RAG** is required when information keeps changing, when I need citations, and when I need access control. The LLM doesn't need to memorise anything. It retrieves at query time.
+>
+> **Fine-tuning** is for when I need output in a specific style or format, stable behaviour, and low latency. But fine-tuning doesn't reliably teach facts, it teaches behaviour. If I fine-tune on today's docs, they will be stale tomorrow and the model can still hallucinate.
+>
+> **Trade-off:** RAG costs me per query, in latency and tokens. Fine-tuning costs me upfront, to train and evaluate. In production, most systems start with RAG plus prompting, and fine-tune only when they need a consistent style or a shorter prompt. I never use fine-tuning as a replacement for retrieval.
 
 ## Key takeaways
 
